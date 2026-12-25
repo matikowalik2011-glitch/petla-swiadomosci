@@ -1,0 +1,1516 @@
+body {
+    background-color: #0b0d12;
+    color: #e8e8e8;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    color: #d6b46a;
+    font-size: 48px;
+    margin-top: 150px;
+}
+
+p {
+    color: #aeb4c0;
+    font-size: 20px;
+}
+.main-button {
+    display: inline-block;
+    margin-top: 35px;
+    padding: 16px 32px;
+    border: 1px solid #d6b46a;
+    color: #d6b46a;
+    text-decoration: none;
+    font-size: 13px;
+    letter-spacing: 3px;
+    transition: 0.3s;
+}
+
+.main-button:hover {
+    background-color: #d6b46a;
+    color: #0b0d12;
+}
+#koncepcja {
+    max-width: 850px;
+    margin: 180px auto 100px;
+    padding: 60px 30px;
+    border-top: 1px solid #34302a;
+}
+
+#koncepcja h2 {
+    color: #d6b46a;
+    font-size: 32px;
+    margin-bottom: 35px;
+}
+
+#koncepcja p {
+    color: #b8bdc7;
+    font-size: 18px;
+    line-height: 1.9;
+    margin-bottom: 25px;
+}
+#model {
+    max-width: 850px;
+    margin: 100px auto;
+    padding: 60px 30px;
+    border-top: 1px solid #34302a;
+}
+
+#model h2 {
+    color: #d6b46a;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+#model p {
+    color: #b8bdc7;
+    font-size: 18px;
+    line-height: 1.8;
+}
+.levels {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 50px;
+}
+
+.level {
+    text-align: left;
+    padding: 30px;
+    background-color: #121720;
+    border: 1px solid #292f38;
+    border-left: 3px solid #d6b46a;
+    transition: 0.3s;
+}
+
+.level:hover {
+    background-color: #191f29;
+    border-color: #d6b46a;
+    transform: translateX(8px);
+}
+
+.level span {
+    color: #d6b46a;
+    font-size: 12px;
+    letter-spacing: 3px;
+}
+
+.level h3 {
+    color: #eeeeee;
+    font-size: 23px;
+    margin: 15px 0;
+}
+
+.level p {
+    color: #aeb4c0;
+    font-size: 16px;
+    margin: 0;
+}
+#level-info {
+    margin-top: 40px;
+    padding: 35px;
+    background-color: #121720;
+    border: 1px solid #34302a;
+    text-align: left;
+    min-height: 100px;
+}
+
+#level-info h3 {
+    color: #d6b46a;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+#level-info p {
+    color: #b8bdc7;
+    font-size: 17px;
+    line-height: 1.8;
+}
+.level.active {
+    border: 1px solid #d6b46a;
+    border-left: 4px solid #d6b46a;
+    background-color: #202735;
+    box-shadow: 0 0 20px rgba(214, 180, 106, 0.08);
+}
+/* INTERAKTYWNY EKSPERYMENT */
+
+#eksperyment {
+    max-width: 850px;
+    margin: 120px auto;
+    padding: 80px 30px;
+    border-top: 1px solid #34302a;
+}
+
+.experiment-header {
+    margin-bottom: 60px;
+}
+
+.experiment-label {
+    color: #d6b46a;
+    font-size: 11px;
+    letter-spacing: 4px;
+}
+
+.experiment-header h2 {
+    color: #d6b46a;
+    font-size: 38px;
+    letter-spacing: 5px;
+    margin: 25px 0;
+}
+
+.experiment-header p {
+    color: #aeb4c0;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.experiment-panel {
+    padding: 45px 35px;
+    background: linear-gradient(145deg, #151c27, #0e121a);
+    border: 1px solid #34302a;
+    box-shadow: 0 0 40px rgba(0, 0, 0, 0.3);
+}
+
+.experiment-progress {
+    display: flex;
+    justify-content: space-between;
+    color: #d6b46a;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.experiment-content {
+    padding: 65px 10px;
+}
+
+.experiment-symbol {
+    color: #d6b46a;
+    font-size: 65px;
+    margin-bottom: 25px;
+    text-shadow: 0 0 25px rgba(214, 180, 106, 0.3);
+}
+
+.experiment-content h3 {
+    color: #eeeeee;
+    font-size: 27px;
+    line-height: 1.5;
+}
+
+.experiment-content p {
+    color: #aeb4c0;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.experiment-button {
+    padding: 17px 35px;
+    background: transparent;
+    border: 1px solid #d6b46a;
+    color: #d6b46a;
+    letter-spacing: 3px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.experiment-button:hover {
+    background: #d6b46a;
+    color: #0b0d12;
+}
+
+.experiment-note {
+    margin-top: 30px;
+    font-size: 13px;
+    color: #737d8d;
+}
+/* ARCHITEKTURA ŚWIADOMOŚCI */
+
+#visualizacja {
+    max-width: 950px;
+    margin: 120px auto;
+    padding: 80px 30px;
+    border-top: 1px solid #34302a;
+}
+
+.visualization-header {
+    margin-bottom: 60px;
+}
+
+.visualization-header h2 {
+    color: #d6b46a;
+    font-size: 32px;
+    letter-spacing: 3px;
+    margin: 25px 0;
+}
+
+.visualization-header p {
+    color: #aeb4c0;
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+.consciousness-model {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 55px 20px;
+    background: radial-gradient(circle, #19212d 0%, #0b0d12 70%);
+    border: 1px solid #292f38;
+}
+
+.consciousness-core {
+    position: relative;
+    width: 220px;
+    height: 220px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.core-ring {
+    position: absolute;
+    border: 1px solid rgba(214, 180, 106, 0.5);
+    border-radius: 50%;
+    animation: pulse-ring 4s ease-in-out infinite;
+}
+
+.ring-one {
+    width: 100%;
+    height: 100%;
+}
+
+.ring-two {
+    width: 78%;
+    height: 78%;
+    animation-delay: 0.5s;
+}
+
+.ring-three {
+    width: 56%;
+    height: 56%;
+    animation-delay: 1s;
+}
+
+.core-center {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    color: #d6b46a;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.core-center span {
+    font-size: 35px;
+}
+
+.model-level {
+    width: 75%;
+    max-width: 450px;
+    box-sizing: border-box;
+    padding: 20px;
+    margin-top: 35px;
+    border: 1px solid #66583a;
+    background: #121720;
+    color: #eeeeee;
+    letter-spacing: 2px;
+    font-size: 13px;
+}
+
+.model-level span {
+    color: #d6b46a;
+    margin-right: 15px;
+}
+
+.model-infinity {
+    color: #d6b46a;
+    font-size: 65px;
+    margin-top: 30px;
+    text-shadow: 0 0 25px rgba(214, 180, 106, 0.3);
+}
+
+.model-caption {
+    color: #737d8d;
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin-top: 25px;
+}
+
+@keyframes pulse-ring {
+    0%, 100% {
+        transform: scale(1);
+        opacity: 0.5;
+    }
+
+    50% {
+        transform: scale(1.08);
+        opacity: 1;
+    }
+}
+/* SIEĆ ŚWIADOMOŚCI */
+
+#siec {
+    max-width: 1050px;
+    margin: 120px auto;
+    padding: 80px 30px;
+    border-top: 1px solid #34302a;
+}
+
+.network-header {
+    margin-bottom: 60px;
+}
+
+.network-header h2 {
+    color: #d6b46a;
+    font-size: 32px;
+    letter-spacing: 4px;
+    margin: 25px 0;
+}
+
+.network-header p {
+    color: #aeb4c0;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.network {
+    padding: 55px 25px;
+    background: radial-gradient(circle, #19212d, #0b0d12 75%);
+    border: 1px solid #292f38;
+}
+
+.network-node {
+    padding: 18px 15px;
+    background: #121720;
+    border: 1px solid #66583a;
+    color: #d6b46a;
+    font-size: 12px;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.network-node:hover {
+    background: #202735;
+    border-color: #d6b46a;
+    box-shadow: 0 0 18px rgba(214, 180, 106, 0.15);
+}
+
+.main-node {
+    max-width: 260px;
+    margin: auto;
+    border: 1px solid #d6b46a;
+    font-size: 15px;
+    font-weight: bold;
+    box-shadow: 0 0 25px rgba(214, 180, 106, 0.12);
+}
+
+.network-branches {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 45px;
+}
+
+.network-branch {
+    flex: 1;
+    max-width: 280px;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+}
+
+.network-connection {
+    width: 2px;
+    height: 35px;
+    margin: auto;
+    background: linear-gradient(to bottom, #d6b46a, #66583a);
+}
+
+.network-ending {
+    margin-top: 50px;
+    color: #d6b46a;
+}
+
+.network-ending span {
+    font-size: 65px;
+    text-shadow: 0 0 25px rgba(214, 180, 106, 0.3);
+}
+
+.network-ending p {
+    color: #737d8d;
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+@media (max-width: 650px) {
+    .network-branches {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .network-branch {
+        width: 100%;
+    }
+}
+/* GRANICE ŚWIADOMOŚCI */
+
+#granice {
+    max-width: 1050px;
+    margin: 120px auto;
+    padding: 80px 30px;
+    border-top: 1px solid #34302a;
+}
+
+.limits-header {
+    margin-bottom: 60px;
+}
+
+.limits-header h2 {
+    color: #d6b46a;
+    font-size: 32px;
+    letter-spacing: 4px;
+    margin: 25px 0;
+}
+
+.limits-header p {
+    color: #aeb4c0;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.limits-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.limit-card {
+    padding: 30px 25px;
+    background: linear-gradient(145deg, #151c27, #10151d);
+    border: 1px solid #34302a;
+    text-align: left;
+    transition: 0.3s;
+}
+
+.limit-card:hover {
+    border-color: #d6b46a;
+    transform: translateY(-6px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+.limit-card span {
+    color: #d6b46a;
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+.limit-card h3 {
+    color: #eeeeee;
+    font-size: 20px;
+    line-height: 1.5;
+    margin: 25px 0 15px;
+}
+
+.limit-card p {
+    color: #aeb4c0;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.limits-ending {
+    margin-top: 65px;
+}
+
+.limits-ending span {
+    color: #d6b46a;
+    font-size: 75px;
+    text-shadow: 0 0 25px rgba(214, 180, 106, 0.25);
+}
+
+.limits-ending p {
+    color: #737d8d;
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+@media (max-width: 750px) {
+    .limits-grid {
+        grid-template-columns: 1fr;
+    }
+}
+/* PERSPEKTYWA NAUKOWA */
+
+#nauka {
+    max-width: 1050px;
+    margin: 120px auto;
+    padding: 80px 30px;
+    border-top: 1px solid #34302a;
+}
+
+.science-header {
+    margin-bottom: 60px;
+}
+
+.science-header h2 {
+    color: #d6b46a;
+    font-size: 32px;
+    letter-spacing: 4px;
+    margin: 25px 0;
+}
+
+.science-header p {
+    color: #aeb4c0;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.science-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.science-card {
+    padding: 30px 25px;
+    background: linear-gradient(145deg, #151c27, #10151d);
+    border: 1px solid #34302a;
+    transition: 0.3s;
+}
+
+.science-card:hover {
+    border-color: #d6b46a;
+    transform: translateY(-6px);
+}
+
+.science-card span {
+    color: #d6b46a;
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+.science-card h3 {
+    color: #eeeeee;
+    font-size: 20px;
+    margin: 25px 0 15px;
+}
+
+.science-card p {
+    color: #aeb4c0;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.science-note {
+    margin-top: 35px;
+    color: #737d8d;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+@media (max-width: 750px) {
+    .science-grid {
+        grid-template-columns: 1fr;
+    }
+}
+/* GENEZA KONCEPCJI */
+
+#geneza {
+    max-width: 1050px;
+    margin: 120px auto;
+    padding: 80px 30px;
+    border-top: 1px solid #34302a;
+}
+
+.genesis-header {
+    margin-bottom: 60px;
+}
+
+.genesis-header h2 {
+    color: #d6b46a;
+    font-size: 32px;
+    letter-spacing: 4px;
+    margin: 25px 0;
+}
+
+.genesis-header p {
+    color: #aeb4c0;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.genesis-content {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.genesis-block {
+    padding: 30px 25px;
+    background: linear-gradient(145deg, #151c27, #10151d);
+    border: 1px solid #34302a;
+    transition: 0.3s;
+}
+
+.genesis-block:hover {
+    border-color: #d6b46a;
+    transform: translateY(-6px);
+}
+
+.genesis-block span {
+    color: #d6b46a;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.genesis-block h3 {
+    color: #eeeeee;
+    font-size: 20px;
+    line-height: 1.5;
+    margin: 25px 0 15px;
+}
+
+.genesis-block p {
+    color: #aeb4c0;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.genesis-ending {
+    margin-top: 50px;
+    padding-top: 25px;
+    border-top: 1px solid #34302a;
+    color: #d6b46a;
+    font-size: 11px;
+    letter-spacing: 4px;
+}
+
+@media (max-width: 750px) {
+    .genesis-content {
+        grid-template-columns: 1fr;
+    }
+}
+/* FUNDAMENTY KONCEPCJI */
+
+#fundamenty {
+    max-width: 1050px;
+    margin: 120px auto;
+    padding: 80px 30px;
+    border-top: 1px solid #34302a;
+}
+
+.foundation-header {
+    margin-bottom: 60px;
+}
+
+.foundation-header h2 {
+    color: #d6b46a;
+    font-size: 32px;
+    letter-spacing: 4px;
+    margin: 25px 0;
+}
+
+.foundation-header p {
+    color: #aeb4c0;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.foundation-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.foundation-card {
+    padding: 35px 25px;
+    background: linear-gradient(145deg, #151c27, #10151d);
+    border: 1px solid #34302a;
+    transition: 0.3s;
+}
+
+.foundation-card:hover {
+    border-color: #d6b46a;
+    transform: translateY(-6px);
+}
+
+.foundation-card span {
+    color: #d6b46a;
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+.foundation-symbol {
+    color: #d6b46a;
+    font-size: 48px;
+    margin: 30px 0;
+    text-shadow: 0 0 20px rgba(214, 180, 106, 0.25);
+}
+
+.foundation-card h3 {
+    color: #eeeeee;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.foundation-card p {
+    color: #aeb4c0;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+@media (max-width: 750px) {
+    .foundation-grid {
+        grid-template-columns: 1fr;
+    }
+}
+/* PARADOKSY I PROBLEMY */
+
+#paradoksy {
+    max-width: 1050px;
+    margin: 120px auto;
+    padding: 80px 30px;
+    border-top: 1px solid #34302a;
+}
+
+.paradox-header {
+    margin-bottom: 60px;
+}
+
+.paradox-header h2 {
+    color: #d6b46a;
+    font-size: 32px;
+    letter-spacing: 4px;
+    margin: 25px 0;
+}
+
+.paradox-header p {
+    color: #aeb4c0;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.paradox-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.paradox-card {
+    padding: 30px 25px;
+    background: linear-gradient(145deg, #151c27, #10151d);
+    border: 1px solid #34302a;
+    transition: 0.3s;
+}
+
+.paradox-card:hover {
+    border-color: #d6b46a;
+    transform: translateY(-6px);
+}
+
+.paradox-card span {
+    color: #d6b46a;
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+.paradox-card h3 {
+    color: #eeeeee;
+    font-size: 20px;
+    line-height: 1.5;
+    margin: 25px 0 15px;
+}
+
+.paradox-card p {
+    color: #aeb4c0;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.paradox-ending {
+    margin-top: 55px;
+}
+
+.paradox-ending span {
+    color: #d6b46a;
+    font-size: 70px;
+}
+
+.paradox-ending p {
+    color: #737d8d;
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+@media (max-width: 750px) {
+    .paradox-grid {
+        grid-template-columns: 1fr;
+    }
+}
+/* ZNACZENIE I ZASTOSOWANIA */
+
+#zastosowania {
+    max-width: 1050px;
+    margin: 120px auto;
+    padding: 80px 30px;
+    border-top: 1px solid #34302a;
+}
+
+.applications-header {
+    margin-bottom: 60px;
+}
+
+.applications-header h2 {
+    color: #d6b46a;
+    font-size: 32px;
+    letter-spacing: 4px;
+    margin: 25px 0;
+}
+
+.applications-header p {
+    color: #aeb4c0;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.applications-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.application-card {
+    padding: 30px 25px;
+    background: linear-gradient(145deg, #151c27, #10151d);
+    border: 1px solid #34302a;
+    transition: 0.3s;
+}
+
+.application-card:hover {
+    border-color: #d6b46a;
+    transform: translateY(-6px);
+}
+
+.application-card span {
+    color: #d6b46a;
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+.application-card h3 {
+    color: #eeeeee;
+    font-size: 20px;
+    margin: 25px 0 15px;
+}
+
+.application-card p {
+    color: #aeb4c0;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+@media (max-width: 750px) {
+    .applications-grid {
+        grid-template-columns: 1fr;
+    }
+}
+/* OTWARTE PYTANIA */
+
+#otwarte-pytania {
+    max-width: 1050px;
+    margin: 120px auto;
+    padding: 80px 30px;
+    border-top: 1px solid #34302a;
+}
+
+.questions-header {
+    margin-bottom: 60px;
+}
+
+.questions-header h2 {
+    color: #d6b46a;
+    font-size: 32px;
+    letter-spacing: 4px;
+    margin: 25px 0;
+}
+
+.questions-header p {
+    color: #aeb4c0;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.questions-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.question-item {
+    display: flex;
+    gap: 25px;
+    padding: 30px;
+    background: linear-gradient(145deg, #151c27, #10151d);
+    border: 1px solid #34302a;
+    transition: 0.3s;
+}
+
+.question-item:hover {
+    border-color: #d6b46a;
+    transform: translateX(5px);
+}
+
+.question-item > span {
+    color: #d6b46a;
+    font-size: 22px;
+    min-width: 35px;
+}
+
+.question-item h3 {
+    color: #eeeeee;
+    font-size: 19px;
+    line-height: 1.5;
+    margin-bottom: 12px;
+}
+
+.question-item p {
+    color: #aeb4c0;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.questions-ending {
+    margin-top: 55px;
+}
+
+.questions-ending span {
+    color: #d6b46a;
+    font-size: 70px;
+    text-shadow: 0 0 25px rgba(214, 180, 106, 0.25);
+}
+
+.questions-ending p {
+    color: #737d8d;
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+/* INTERAKTYWNA MAPA ŚWIADOMOŚCI */
+
+#mapa {
+    max-width: 1050px;
+    margin: 120px auto;
+    padding: 80px 30px;
+    border-top: 1px solid #34302a;
+}
+
+.map-header {
+    margin-bottom: 60px;
+}
+
+.map-header h2 {
+    color: #d6b46a;
+    font-size: 32px;
+    letter-spacing: 4px;
+    margin: 25px 0;
+}
+
+.map-header p {
+    color: #aeb4c0;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.map-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 45px 20px;
+    background: radial-gradient(circle, #19212d, #0b0d12 75%);
+    border: 1px solid #292f38;
+}
+
+.map-node {
+    width: 75%;
+    max-width: 420px;
+    padding: 20px;
+    box-sizing: border-box;
+    background: #121720;
+    border: 1px solid #66583a;
+    color: #eeeeee;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.map-node:hover {
+    border-color: #d6b46a;
+    background: #202735;
+    box-shadow: 0 0 20px rgba(214, 180, 106, 0.15);
+    transform: scale(1.03);
+}
+
+.map-node span {
+    color: #d6b46a;
+    margin-right: 15px;
+}
+
+.main-map-node {
+    border-color: #d6b46a;
+}
+
+.infinity-node {
+    border-style: dashed;
+}
+
+.map-connector {
+    width: 2px;
+    height: 35px;
+    background: linear-gradient(to bottom, #d6b46a, #66583a);
+}
+
+#map-info {
+    margin-top: 30px;
+    padding: 30px;
+    background: #121720;
+    border: 1px solid #34302a;
+    min-height: 100px;
+}
+
+#map-info h3 {
+    color: #d6b46a;
+    font-size: 17px;
+    letter-spacing: 2px;
+}
+
+#map-info p {
+    color: #aeb4c0;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-top: 15px;
+}
+/* GŁÓWNA NAWIGACJA */
+
+.main-navigation {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    padding: 25px 6%;
+    background: rgba(11, 13, 18, 0.95);
+    border-bottom: 1px solid #34302a;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    backdrop-filter: blur(12px);
+}
+
+.nav-logo {
+    color: #d6b46a;
+    font-size: 15px;
+    letter-spacing: 3px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.nav-logo span {
+    color: #eeeeee;
+}
+
+.nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 22px;
+}
+
+.nav-links a {
+    color: #aeb4c0;
+    text-decoration: none;
+    font-size: 10px;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #d6b46a;
+}
+
+@media (max-width: 850px) {
+    .main-navigation {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .nav-links {
+        justify-content: flex-start;
+        gap: 15px;
+    }
+}
+/* ZAKOŃCZENIE */
+
+#zakonczenie {
+    max-width: 1050px;
+    margin: 150px auto 80px;
+    padding: 120px 30px;
+    border-top: 1px solid #34302a;
+    border-bottom: 1px solid #34302a;
+    text-align: center;
+    background: radial-gradient(circle, #19212d 0%, #0b0d12 70%);
+}
+
+.ending-content {
+    max-width: 750px;
+    margin: auto;
+}
+
+.ending-content h2 {
+    color: #d6b46a;
+    font-size: 35px;
+    line-height: 1.5;
+    letter-spacing: 3px;
+    margin: 30px 0;
+}
+
+.ending-symbol {
+    color: #d6b46a;
+    font-size: 110px;
+    margin: 35px 0;
+    text-shadow: 0 0 40px rgba(214, 180, 106, 0.3);
+}
+
+.ending-content p {
+    color: #aeb4c0;
+    font-size: 17px;
+    line-height: 2;
+    margin: 25px 0;
+}
+
+.ending-content h3 {
+    color: #eeeeee;
+    font-size: 17px;
+    line-height: 2;
+    letter-spacing: 2px;
+    margin-top: 60px;
+}
+
+@media (max-width: 750px) {
+    .ending-content h2 {
+        font-size: 25px;
+    }
+
+    .ending-symbol {
+        font-size: 85px;
+    }
+}
+/* PROSTE WYJAŚNIENIE */
+
+#proste-wyjasnienie {
+    max-width: 1050px;
+    margin: 120px auto;
+    padding: 85px 30px;
+    border-top: 1px solid #34302a;
+    background: radial-gradient(circle at center, #171e29, #0b0d12 75%);
+}
+
+.simple-header {
+    max-width: 800px;
+    margin-bottom: 65px;
+}
+
+.simple-header h2 {
+    color: #d6b46a;
+    font-size: 32px;
+    letter-spacing: 3px;
+    line-height: 1.5;
+    margin: 25px 0;
+}
+
+.simple-header p {
+    color: #aeb4c0;
+    font-size: 17px;
+    line-height: 1.9;
+}
+
+.simple-content {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.simple-step {
+    padding: 30px;
+    background: #121720;
+    border: 1px solid #34302a;
+    transition: 0.3s;
+}
+
+.simple-step:hover {
+    border-color: #d6b46a;
+    transform: translateY(-4px);
+}
+
+.simple-step span {
+    color: #d6b46a;
+    font-size: 13px;
+    letter-spacing: 3px;
+}
+
+.simple-step h3 {
+    color: #eeeeee;
+    font-size: 19px;
+    line-height: 1.5;
+    margin: 20px 0 15px;
+}
+
+.simple-step p {
+    color: #aeb4c0;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.simple-ending {
+    margin-top: 65px;
+    padding: 45px 30px;
+    text-align: center;
+    border: 1px solid #66583a;
+    background: rgba(18, 23, 32, 0.7);
+}
+
+.simple-ending span {
+    color: #d6b46a;
+    font-size: 75px;
+    text-shadow: 0 0 30px rgba(214, 180, 106, 0.3);
+}
+
+.simple-ending h3 {
+    color: #eeeeee;
+    font-size: 19px;
+    line-height: 1.7;
+    letter-spacing: 2px;
+    margin: 25px 0;
+}
+
+.simple-ending p {
+    color: #aeb4c0;
+    font-size: 15px;
+    line-height: 1.9;
+    max-width: 700px;
+    margin: 20px auto;
+}
+
+.simple-ending .simple-final {
+    color: #d6b46a;
+    font-size: 16px;
+    margin-top: 35px;
+}
+
+@media (max-width: 750px) {
+    .simple-content {
+        grid-template-columns: 1fr;
+    }
+
+    .simple-header h2 {
+        font-size: 25px;
+    }
+}
+/* GRAFIKA GŁÓWNA */
+
+.artwork-main {
+    width: 100%;
+    max-width: 850px;
+    margin: 0 auto 55px;
+    overflow: hidden;
+    border: 1px solid #66583a;
+    box-shadow: 0 0 45px rgba(214, 180, 106, 0.12);
+}
+
+.artwork-main img {
+    display: block;
+    width: 100%;
+    height: auto;
+    transition: transform 0.7s ease;
+}
+
+.artwork-main:hover img {
+    transform: scale(1.025);
+}
+/* DRUGA GRAFIKA – GENEZA */
+
+.artwork-secondary {
+    width: 100%;
+    max-width: 650px;
+    margin: 0 auto 50px;
+    overflow: hidden;
+    border: 1px solid #66583a;
+    box-shadow: 0 0 40px rgba(214, 180, 106, 0.10);
+}
+
+.artwork-secondary img {
+    display: block;
+    width: 100%;
+    height: auto;
+    transition: transform 0.7s ease;
+}
+
+.artwork-secondary:hover img {
+    transform: scale(1.025);
+}
+/* TRZECIA GRAFIKA – ARCHITEKTURA ŚWIADOMOŚCI */
+
+.artwork-third {
+    width: 100%;
+    max-width: 750px;
+    margin: 0 auto 55px;
+    overflow: hidden;
+    border: 1px solid #66583a;
+    box-shadow: 0 0 50px rgba(214, 180, 106, 0.15);
+}
+
+.artwork-third img {
+    display: block;
+    width: 100%;
+    height: auto;
+    transition: transform 0.7s ease;
+}
+
+.artwork-third:hover img {
+    transform: scale(1.025);
+}
+/* SCROLL REVEAL – ANIMACJA SEKCJI */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(35px);
+    transition: opacity 0.9s ease, transform 0.9s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+}
+/* ZŁOTY BLASK NAGŁÓWKÓW */
+
+h1, h2 {
+    text-shadow:
+        0 0 10px rgba(214, 180, 106, 0.12),
+        0 0 25px rgba(214, 180, 106, 0.08);
+    transition: text-shadow 0.4s ease;
+}
+
+h1:hover, h2:hover {
+    text-shadow:
+        0 0 12px rgba(214, 180, 106, 0.35),
+        0 0 30px rgba(214, 180, 106, 0.2);
+}
+/* ZŁOTE PODŚWIETLENIE KART */
+
+.foundation-card {
+    border: 1px solid rgba(214, 180, 106, 0.15);
+    transition:
+        transform 0.4s ease,
+        border-color 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+.foundation-card:hover {
+    transform: translateY(-7px);
+    border-color: rgba(214, 180, 106, 0.7);
+    box-shadow: 0 0 30px rgba(214, 180, 106, 0.13);
+}
+/* ZŁOTE PODŚWIETLENIE – NAUKA */
+
+.science-card {
+    border: 1px solid rgba(214, 180, 106, 0.15);
+    transition:
+        transform 0.4s ease,
+        border-color 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+.science-card:hover {
+    transform: translateY(-7px);
+    border-color: rgba(214, 180, 106, 0.7);
+    box-shadow: 0 0 30px rgba(214, 180, 106, 0.13);
+}
+/* ZŁOTE PODŚWIETLENIE – GRANICE ŚWIADOMOŚCI */
+
+.limit-card {
+    border: 1px solid rgba(214, 180, 106, 0.15);
+    transition:
+        transform 0.4s ease,
+        border-color 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+.limit-card:hover {
+    transform: translateY(-7px);
+    border-color: rgba(214, 180, 106, 0.7);
+    box-shadow: 0 0 30px rgba(214, 180, 106, 0.13);
+}
+/* ZŁOTE PODŚWIETLENIE – PARADOKSY */
+
+.paradox-card {
+    border: 1px solid rgba(214, 180, 106, 0.15);
+    transition:
+        transform 0.4s ease,
+        border-color 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+.paradox-card:hover {
+    transform: translateY(-7px);
+    border-color: rgba(214, 180, 106, 0.7);
+    box-shadow: 0 0 30px rgba(214, 180, 106, 0.13);
+}
+/* ZŁOTE PODŚWIETLENIE – ZASTOSOWANIA */
+
+.application-card {
+    border: 1px solid rgba(214, 180, 106, 0.15);
+    transition:
+        transform 0.4s ease,
+        border-color 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+.application-card:hover {
+    transform: translateY(-7px);
+    border-color: rgba(214, 180, 106, 0.7);
+    box-shadow: 0 0 30px rgba(214, 180, 106, 0.13);
+}
+/* ZŁOTE PODŚWIETLENIE – MAPA ŚWIADOMOŚCI */
+
+.map-node {
+    transition:
+        transform 0.4s ease,
+        border-color 0.4s ease,
+        box-shadow 0.4s ease,
+        background 0.4s ease;
+}
+
+.map-node:hover {
+    border-color: #d6b46a;
+    box-shadow:
+        0 0 20px rgba(214, 180, 106, 0.2),
+        0 0 40px rgba(214, 180, 106, 0.08);
+    transform: scale(1.04);
+}
+/* AKTYWNY ELEMENT MAPY */
+
+.map-node.selected {
+    border-color: #d6b46a;
+    background: #252b35;
+    box-shadow:
+        0 0 20px rgba(214, 180, 106, 0.3),
+        0 0 40px rgba(214, 180, 106, 0.12);
+    transform: scale(1.04);
+}
